@@ -14,4 +14,7 @@ COPY target/verificador-ortografico.jar .
 # lista conteúdo do diretório
 RUN ls -la
 
+# exibe diretório atual
+RUN pwd
+
 ENTRYPOINT exec java $JAVA_OPTS -Djava.security.egd=file:/dev/./urandom -jar /app/verificador-ortografico.jar
