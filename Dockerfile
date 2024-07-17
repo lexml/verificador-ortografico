@@ -4,9 +4,6 @@ LABEL br.leg.camara.secao=SEAPL
 
 WORKDIR /app
 
-RUN apk update
-RUN apk add curl
-
 VOLUME ['/app/config']
 
 ENV JAVA_OPTS=""
