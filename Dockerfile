@@ -1,0 +1,17 @@
+FROM dockerhub.camara.leg.br/infra/openjdk21
+
+LABEL br.leg.camara.secao=SEAPL
+
+WORKDIR /app
+
+RUN apk update
+RUN apk add curl
+
+VOLUME ['/app/config']
+
+ENV JAVA_OPTS=""
+ENV TZ="America/Sao_Paulo"
+
+COPY target/verificador-ortografico.jar .
+
+ENTRYPOINT exec java $JAVA_OPTS -Djava.security.egd=file:/dev/./urandom -jar /app/verificador-ortografico.jar
