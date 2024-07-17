@@ -1,4 +1,4 @@
-FROM dockerhub.camara.leg.br/infra/openjdk21
+FROM dockerhub.camara.leg.br/infra/openjdk:21.0.2_13-jre-jammy-1
 
 LABEL br.leg.camara.secao=SEAPL
 
