@@ -1,4 +1,4 @@
-package br.leg.camara.verificador_ortografico;
+package br.leg.camara.verificadorortografico;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
