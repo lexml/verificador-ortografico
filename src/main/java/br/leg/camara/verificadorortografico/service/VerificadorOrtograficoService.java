@@ -30,8 +30,13 @@ public class VerificadorOrtograficoService {
 
     @PostConstruct
     private void init() {
-        this.dictionary = Hunspell.getDictionary(Paths.get(dictFolder, "pt_BR.dic"),
-                Paths.get(dictFolder, "pt_BR.aff"));
+    	if (ObjectUtils.isEmpty(dictFolder)) {
+    		this.dictionary = Hunspell.forDictionaryInResources("pt_BR", "/dictionaries/");
+    	} else {
+	    	this.dictionary = Hunspell.getDictionary(Paths.get(dictFolder, "pt_BR.dic"),
+	    			Paths.get(dictFolder, "pt_BR.aff"));
+    	}
+        
         this.langTool = new JLanguageTool(new BrazilianPortuguese());
     }
 
