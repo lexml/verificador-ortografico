@@ -38,7 +38,7 @@ Endpoint para verificar a ortografia e gramática de um texto e retornar palavra
 
 Para mais detalhes sobre como utilizar os endpoints e os formatos de resposta, consulte a documentação interativa da API disponível em tempo de execução:
 
-- **URL**: [Swagger UI da API de Verificação Ortográfica](http://localhost:8080/swagger-ui.html)
+- **URL**: [Swagger UI da API de Verificação Ortográfica](https://verificador-ortografico.camara.leg.br/swagger-ui.html)
 - **Descrição**: Documentação completa dos endpoints, parâmetros e exemplos de requisições e respostas.
 
 ## Como Executar
