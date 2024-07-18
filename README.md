@@ -53,6 +53,14 @@ mvn spring-boot:run
 
 Texto a ser verificado: `Reckama que o Presidente do Superior Tribunal Eleitoral não tem poderes para dirigir os trabalhos da Assembleia Constituinte. Além disso afirma que o prazo de notificação foi insificiente.`
 
+- **Requisição para endpoint `spellcheck`**
+```bash
+curl --request POST \
+  --url https://verificador-ortografico.camara.leg.br/spellcheck \
+  --header 'Content-Type: text/plain' \
+  --data 'Reckama que o Presidente do Superior Tribunal Eleitoral não tem poderes para dirigir os trabalhos da Assembleia Constituinte. Além disso afirma que o prazo de notificação foi insificiente.'
+```
+
 - **Retorno do endpoint `spellcheck`** (2 erros encontrados)
 
 ```
@@ -87,6 +95,14 @@ Texto a ser verificado: `Reckama que o Presidente do Superior Tribunal Eleitoral
 		]
 	}
 ]
+```
+
+- **Requisição para endpoint `grammarcheck`**
+```bash
+curl --request POST \
+  --url https://verificador-ortografico.camara.leg.br/grammarcheck \
+  --header 'Content-Type: text/plain' \
+  --data 'Reckama que o Presidente do Superior Tribunal Eleitoral não tem poderes para dirigir os trabalhos da Assembleia Constituinte. Além disso afirma que o prazo de notificação foi insificiente.'
 ```
 
 - **Retorno do endpoint `grammarcheck`** (3 erros encontrados)
